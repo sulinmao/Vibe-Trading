@@ -980,9 +980,9 @@ export function Agent() {
     try {
       const result = await api.uploadFile(file);
       setAttachment({ filename: result.filename, filePath: result.file_path });
-      toast.success(`Uploaded: ${result.filename}`);
+      toast.success(`已上传: ${result.filename}`);
     } catch (err) {
-      toast.error(`Upload failed: ${err instanceof Error ? err.message : "Unknown error"}`);
+      toast.error(`上传失败: ${err instanceof Error ? err.message : "未知错误"}`);
     } finally {
       setUploading(false);
     }
@@ -1162,7 +1162,7 @@ export function Agent() {
             <div className="flex items-center gap-1">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-primary/10 text-primary text-xs font-medium">
                 <Target className="h-3 w-3" />
-                New Research Goal
+                新建研究目标
                 <button type="button" onClick={() => setGoalComposerActive(false)} className="hover:text-destructive transition-colors">
                   <X className="h-3 w-3" />
                 </button>
@@ -1176,7 +1176,7 @@ export function Agent() {
                 onClick={() => setGoalDetailsOpen((open) => !open)}
                 className="inline-flex max-w-full items-center gap-1.5 justify-self-start rounded-lg bg-primary/10 px-2.5 py-1 text-left text-xs font-medium text-primary transition-colors hover:bg-primary/15"
                 title={goalSnapshot.goal.objective}
-                aria-label="Active research goal"
+                aria-label="活跃的研究目标"
                 aria-expanded={goalDetailsOpen}
               >
                 <Target className="h-3 w-3 shrink-0" />
@@ -1191,7 +1191,7 @@ export function Agent() {
                 )}
                 {goalProgress.evidenceTotal > 0 && (
                   <span className="shrink-0 rounded bg-background px-1 font-mono text-[10px] text-primary">
-                    {goalProgress.evidenceTotal} ev
+                    {goalProgress.evidenceTotal} 条证据
                   </span>
                 )}
                 <ChevronDown
@@ -1219,7 +1219,7 @@ export function Agent() {
                           className="inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium text-muted-foreground transition-colors hover:text-foreground"
                         >
                           <X className="h-3 w-3" />
-                          Cancel
+                          取消
                         </button>
                         <button
                           type="button"
@@ -1228,7 +1228,7 @@ export function Agent() {
                           className="inline-flex items-center gap-1 rounded-lg bg-primary px-2 py-1 text-[11px] font-medium text-primary-foreground transition-opacity disabled:opacity-40"
                         >
                           <Check className="h-3 w-3" />
-                          Save
+                          保存
                         </button>
                       </div>
                     </div>
@@ -1290,7 +1290,7 @@ export function Agent() {
                       {latestGoalEvidence(goalSnapshot).map((item) => (
                         <div key={item.evidence_id} className="rounded-lg bg-muted/20 px-2 py-1.5">
                           <div className="mb-0.5 flex items-center justify-between gap-2 text-[10px] text-muted-foreground">
-                            <span className="truncate">{item.source_provider || "evidence"}</span>
+                            <span className="truncate">{item.source_provider || "证据"}</span>
                             <span>{statusLabel(item.verification_status)}</span>
                           </div>
                           <div className="line-clamp-2 text-[11px] leading-relaxed text-foreground">
@@ -1402,7 +1402,7 @@ export function Agent() {
                     className="w-full px-3 py-2 text-left text-sm hover:bg-muted transition-colors flex items-center gap-2"
                   >
                     <Paperclip className="h-4 w-4" />
-                    Upload PDF document
+                    上传 PDF 文档
                   </button>
                   <div className="border-t my-1" />
                   <button
@@ -1416,7 +1416,7 @@ export function Agent() {
                     className="w-full px-3 py-2 text-left text-sm hover:bg-muted transition-colors flex items-center gap-2"
                   >
                     <Target className="h-4 w-4" />
-                    Research Goal
+                    研究目标
                   </button>
                   <button
                     type="button"
@@ -1429,7 +1429,7 @@ export function Agent() {
                     className="w-full px-3 py-2 text-left text-sm hover:bg-muted transition-colors flex items-center gap-2"
                   >
                     <Users className="h-4 w-4" />
-                    Agent Swarm
+                    智能体群组
                   </button>
                   <div className="border-t my-1" />
                   <button
@@ -1441,7 +1441,7 @@ export function Agent() {
                     className="w-full px-3 py-2 text-left text-sm hover:bg-muted transition-colors flex items-center gap-2"
                   >
                     <Landmark className="h-4 w-4" />
-                    Check Trading Connector
+                    检查交易连接器
                   </button>
                   <button
                     type="button"
@@ -1452,7 +1452,7 @@ export function Agent() {
                     className="w-full px-3 py-2 text-left text-sm hover:bg-muted transition-colors flex items-center gap-2"
                   >
                     <Landmark className="h-4 w-4" />
-                    Analyze Connector Portfolio
+                    分析连接器投资组合
                   </button>
                 </div>
               )}
@@ -1498,8 +1498,8 @@ export function Agent() {
               }}
               placeholder={
                 goalComposerActive
-                  ? "Describe the research goal to attach to this session"
-                  : "e.g. Create a dual MA crossover strategy for 000001.SZ, backtest 2024"
+                  ? "描述要附加到本次会话的研究目标"
+                  : "例如：为 000001.SZ 创建一个双均线交叉策略，回测 2024 年"
               }
               className="flex-1 px-4 py-2.5 rounded-xl border bg-background text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 transition-shadow resize-none max-h-32 overflow-y-auto"
               disabled={status === "streaming"}
@@ -1509,7 +1509,7 @@ export function Agent() {
                 type="button"
                 onClick={handleExport}
                 className="px-3 py-2.5 rounded-xl border text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-                title="Export chat"
+                title="导出聊天"
               >
                 <Download className="h-4 w-4" />
               </button>
@@ -1519,7 +1519,7 @@ export function Agent() {
                 type="button"
                 onClick={handleCancel}
                 className="px-4 py-2.5 rounded-xl bg-destructive text-destructive-foreground text-sm font-medium hover:opacity-90 transition-opacity"
-                title="Stop generation"
+                title="停止生成"
               >
                 <Square className="h-4 w-4" />
               </button>

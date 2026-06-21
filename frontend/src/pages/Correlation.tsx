@@ -50,7 +50,7 @@ export function Correlation() {
             className="w-full px-3 py-2 rounded-md border bg-background text-sm"
           />
           <p className="text-xs text-muted-foreground">
-            Comma-separated ticker symbols, e.g. BTC-USDT,ETH-USDT,AAPL,SPY
+            逗号分隔的股票代码，例如 BTC-USDT,ETH-USDT,AAPL,SPY
           </p>
         </div>
 

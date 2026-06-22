@@ -160,6 +160,18 @@ TEST_MODULES = [
     "tests.test_personal_research_maintenance",
     # v108.5 Release Gate
     "tests.test_batch_operations_release_gate",
+    # v109.0 Migration Audit
+    "tests.test_workspace_migration_audit",
+    # v109.1 Schema Version
+    "tests.test_personal_research_schema_version",
+    # v109.2 Migration
+    "tests.test_personal_research_migration",
+    # v109.3 Compatibility
+    "tests.test_personal_research_compatibility",
+    # v109.4 Upgrade Validation
+    "tests.test_personal_research_upgrade_validation",
+    # v109.5 Release Gate
+    "tests.test_workspace_migration_release_gate",
 ]
 
 def main():

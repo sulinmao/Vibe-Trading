@@ -100,6 +100,18 @@ TEST_MODULES = [
     "tests.test_workspace_explorer_view",
     # v103.5 Release Gate
     "tests.test_workspace_explorer_release_gate",
+    # v104.0 Search Audit
+    "tests.test_search_filter_audit",
+    # v104.1 Search Runtime
+    "tests.test_personal_research_search",
+    # v104.2 Filter Runtime
+    "tests.test_personal_research_filters",
+    # v104.3 Search View
+    "tests.test_search_filter_view",
+    # v104.4 Search Integration
+    "tests.test_personal_research_search_integration",
+    # v104.5 Release Gate
+    "tests.test_search_filter_release_gate",
 ]
 
 def main():

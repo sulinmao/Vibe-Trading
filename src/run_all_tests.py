@@ -56,6 +56,26 @@ TEST_MODULES = [
     "tests.test_daily_research_operating_system",
     # v100.5 Dashboard Projection
     "tests.test_dashboard_data_projection_audit",
+    # v100.6 Dashboard Renderer
+    "tests.test_personal_research_dashboard_renderer",
+    # v100.7 Dashboard Navigation
+    "tests.test_personal_research_dashboard_navigation",
+    # v100.8 Dashboard Recovery
+    "tests.test_personal_research_dashboard_recovery",
+    # v100.9 Dashboard Journal
+    "tests.test_personal_research_dashboard_journal",
+    # v101.0 Dashboard Evidence
+    "tests.test_personal_research_dashboard_evidence",
+    # v101.1 Dashboard Timeline
+    "tests.test_personal_research_dashboard_timeline",
+    # v101.2 Integration Audit
+    "tests.test_dashboard_integration_audit",
+    # v101.3 Consistency Gate
+    "tests.test_dashboard_consistency_gate",
+    # v101.4 Release Snapshot
+    "tests.test_dashboard_release_snapshot",
+    # v101.5 Release Gate
+    "tests.test_dashboard_release_gate",
 ]
 
 def main():

@@ -76,6 +76,18 @@ TEST_MODULES = [
     "tests.test_dashboard_release_snapshot",
     # v101.5 Release Gate
     "tests.test_dashboard_release_gate",
+    # v102.0 GUI Audit
+    "tests.test_dashboard_gui_audit",
+    # v102.1 Dashboard View
+    "tests.test_dashboard_view",
+    # v102.2 Navigation Integration
+    "tests.test_dashboard_navigation_integration",
+    # v102.3 Detail Views
+    "tests.test_dashboard_detail_views",
+    # v102.4 Refresh Layer
+    "tests.test_dashboard_refresh",
+    # v102.5 GUI Release Gate
+    "tests.test_dashboard_gui_release_gate",
 ]
 
 def main():

@@ -148,6 +148,18 @@ TEST_MODULES = [
     "tests.test_research_health_view",
     # v107.5 Release Gate
     "tests.test_research_health_release_gate",
+    # v108.0 Batch Audit
+    "tests.test_batch_operations_audit",
+    # v108.1 Batch Archive
+    "tests.test_personal_research_batch_archive",
+    # v108.2 Batch Restore
+    "tests.test_personal_research_batch_restore",
+    # v108.3 Batch Export
+    "tests.test_personal_research_batch_export",
+    # v108.4 Maintenance
+    "tests.test_personal_research_maintenance",
+    # v108.5 Release Gate
+    "tests.test_batch_operations_release_gate",
 ]
 
 def main():

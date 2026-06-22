@@ -112,6 +112,18 @@ TEST_MODULES = [
     "tests.test_personal_research_search_integration",
     # v104.5 Release Gate
     "tests.test_search_filter_release_gate",
+    # v105.0 Reporting Audit
+    "tests.test_reporting_export_audit",
+    # v105.1 Reporting
+    "tests.test_personal_research_reporting",
+    # v105.2 Export
+    "tests.test_personal_research_export",
+    # v105.3 Reporting View
+    "tests.test_reporting_view",
+    # v105.4 Reporting Integration
+    "tests.test_personal_research_reporting_integration",
+    # v105.5 Release Gate
+    "tests.test_reporting_release_gate",
 ]
 
 def main():

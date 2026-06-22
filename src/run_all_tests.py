@@ -46,6 +46,16 @@ TEST_MODULES = [
     "tests.test_timeline_system_completion_audit",
     # v100.0 Dashboard Plan
     "tests.test_personal_research_dashboard_ux_plan",
+    # v100.1 Integration Audit
+    "tests.test_workspace_integration_audit",
+    # v100.2 Workflow
+    "tests.test_personal_research_workflow",
+    # v100.3 Consistency Gate
+    "tests.test_workspace_consistency_gate",
+    # v100.4 Daily OS
+    "tests.test_daily_research_operating_system",
+    # v100.5 Dashboard Projection
+    "tests.test_dashboard_data_projection_audit",
 ]
 
 def main():

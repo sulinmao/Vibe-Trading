@@ -88,6 +88,18 @@ TEST_MODULES = [
     "tests.test_dashboard_refresh",
     # v102.5 GUI Release Gate
     "tests.test_dashboard_gui_release_gate",
+    # v103.0 Explorer Audit
+    "tests.test_workspace_explorer_audit",
+    # v103.1 Explorer Runtime
+    "tests.test_personal_research_workspace_explorer",
+    # v103.2 Detail Explorer
+    "tests.test_personal_research_detail_explorer",
+    # v103.3 Link Explorer
+    "tests.test_personal_research_link_explorer",
+    # v103.4 Explorer View
+    "tests.test_workspace_explorer_view",
+    # v103.5 Release Gate
+    "tests.test_workspace_explorer_release_gate",
 ]
 
 def main():

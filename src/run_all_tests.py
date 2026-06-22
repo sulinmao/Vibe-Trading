@@ -6,6 +6,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 TEST_MODULES = [
+    # v94.6–v95.0 Dead Architecture
     "tests.test_never_implemented_architecture_audit",
     "tests.test_contract_usage_audit",
     "tests.test_governance_density_audit",
@@ -14,6 +15,37 @@ TEST_MODULES = [
     "tests.test_architecture_freeze_baseline",
     "tests.test_legacy_family_freeze_gate",
     "tests.test_governance_recovery_gate",
+    # v96.0 Workspace UX
+    "tests.test_workspace_ux_gap_audit",
+    # v96.1 Facade
+    "tests.test_personal_research_workspace_facade",
+    # v96.2 Recovery
+    "tests.test_personal_research_recovery",
+    "tests.test_research_workspace_save_load_integration",
+    "tests.test_json_store_unification_contract",
+    # v96.3 Daily Loop
+    "tests.test_personal_research_daily_loop",
+    "tests.test_research_workspace_brief",
+    # v97.0 Journal UX
+    "tests.test_research_journal_ux_audit",
+    # v97.1 Journal Entry
+    "tests.test_personal_research_journal_entry_builder",
+    # v97.2 Journal Persistence
+    "tests.test_personal_research_journal_persistence",
+    # v98.0 Evidence UX
+    "tests.test_evidence_navigation_ux_audit",
+    # v98.1 Evidence Navigation
+    "tests.test_evidence_navigation",
+    "tests.test_evidence_binder_relationship_summary",
+    "tests.test_evidence_inbox_normalization",
+    # v99.0 Timeline UX
+    "tests.test_timeline_usability_audit",
+    # v99.1 Timeline Review
+    "tests.test_research_timeline_review",
+    "tests.test_research_timeline_navigation",
+    "tests.test_timeline_system_completion_audit",
+    # v100.0 Dashboard Plan
+    "tests.test_personal_research_dashboard_ux_plan",
 ]
 
 def main():

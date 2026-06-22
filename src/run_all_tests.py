@@ -124,6 +124,18 @@ TEST_MODULES = [
     "tests.test_personal_research_reporting_integration",
     # v105.5 Release Gate
     "tests.test_reporting_release_gate",
+    # v106.0 Snapshot Audit
+    "tests.test_workspace_snapshot_audit",
+    # v106.1 Snapshot
+    "tests.test_personal_research_snapshot",
+    # v106.2 Archive
+    "tests.test_personal_research_archive",
+    # v106.3 Restore
+    "tests.test_personal_research_restore",
+    # v106.4 History
+    "tests.test_personal_research_history",
+    # v106.5 Release Gate
+    "tests.test_workspace_snapshot_release_gate",
 ]
 
 def main():

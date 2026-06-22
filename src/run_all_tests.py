@@ -172,6 +172,18 @@ TEST_MODULES = [
     "tests.test_personal_research_upgrade_validation",
     # v109.5 Release Gate
     "tests.test_workspace_migration_release_gate",
+    # v110.0 CLI Audit
+    "tests.test_cli_workspace_audit",
+    # v110.1 Workspace CLI
+    "tests.test_workspace_cli",
+    # v110.2 Search CLI
+    "tests.test_search_cli",
+    # v110.3 Reporting CLI
+    "tests.test_reporting_cli",
+    # v110.4 Snapshot CLI
+    "tests.test_snapshot_cli",
+    # v110.5 Release Gate
+    "tests.test_cli_release_gate",
 ]
 
 def main():
